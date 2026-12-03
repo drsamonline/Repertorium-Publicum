@@ -1,5 +1,11 @@
 # Repertorium Publicum Explorer
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="Repertorium-Publicum — Repertorium Publicum (2008), an open Kent-derived repertory, as a searchable ledger — 74,480 rubrics, 735,460 graded remedy links, a case builder and grade-weighted repertorisation. Offline in one HTML file: no server, no account." width="100%">
+</p>
+<!-- visual:end -->
+
 ![offline: no network](docs/assets/badge-offline.svg)
 ![deps: 0 runtime](docs/assets/badge-deps.svg)
 ![tests: 14 passing](docs/assets/badge-tests.svg)
