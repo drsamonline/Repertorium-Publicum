@@ -24,7 +24,7 @@ repertorisation — in one HTML file that runs with no server, no account and no
 
 <!-- shot:start -->
 
-![Screenshot](docs/shot.png)
+![Screenshot](docs/screenshot.png)
 
 <!-- shot:end -->
 
