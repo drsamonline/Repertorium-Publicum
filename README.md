@@ -17,8 +17,8 @@
 **Repertorium Publicum** (2008) — the printed three grades intact, a case builder, and grade-weighted
 repertorisation — in one HTML file that runs with no server, no account and no network.
 
-**[Open the repertory →](https://drsamonline.github.io/kent-repertory-explorer/play/index.html)** ·
-[the landing page](https://drsamonline.github.io/kent-repertory-explorer/) ·
+**[Open the repertory →](https://drsamonline.github.io/Repertorium-Publicum/play/)** ·
+[the landing page](https://drsamonline.github.io/Repertorium-Publicum/) ·
 [the data](https://github.com/drsamonline/homoeopathic-materia-medica-repertory-json) ·
 [the source](pipeline/)
 
