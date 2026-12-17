@@ -39,6 +39,9 @@ jobs:
     uses: drsamonline/app-builder/.github/workflows/build.yml@a1dfa124cbc55390598295a0c8be54dae33696c0   # was @main
     with:
       app_name: kent-repertory-explorer
+      # The repo was renamed; Pages serves at /Repertorium-Publicum/, so the default
+      # shot URL (…/<app_name>/play/) captured a 404 page. This is the live app.
+      shot_url: https://drsamonline.github.io/Repertorium-Publicum/play/
       app_src: docs/play
       deploy_path: docs
     permissions:
