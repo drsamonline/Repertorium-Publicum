@@ -1,0 +1,6 @@
+{
+  "$comment": "What is not a page. pipeline/app_template.html is a template: build_app.py substitutes its placeholders, so its links are only valid in the built output.",
+  "ignore": [
+    "pipeline/"
+  ]
+}
