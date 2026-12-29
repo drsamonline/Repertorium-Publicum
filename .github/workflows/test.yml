@@ -56,10 +56,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Install the suite's dependencies
-        run: npm install --no-audit --no-fund
+      # No npm install: this repository has no package.json — the suites are plain Node, and
+      # `npm install` here fails with ENOENT on package.json.
       - name: The five checks, pinned to gate-kit's canonical commit
         run: |
           git clone --quiet https://github.com/drsamonline/gate-kit /tmp/gate-kit
           git -C /tmp/gate-kit checkout --quiet 67be0cae27e2a9bfcc18ffc3583103eb1673131e
-          node /tmp/gate-kit/gate-kit.js links meta claims docs assets
+          node /tmp/gate-kit/gate-kit.js links meta claims docs assets || { echo "--- suite output ---"; node test-node.js; exit 1; }
