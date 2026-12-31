@@ -8,7 +8,7 @@
  * Fixed: CORE listed './app.html', which does not exist here (the app is
  * ./play/index.html). addAll() rejected, the catch swallowed it, and nothing
  * was ever precached — so the offline promise was never kept. */
-const CACHE = 'rpe-v5';
+const CACHE = 'rpe-v6';
 const CORE = [
   './',
   './index.html',
@@ -18,7 +18,11 @@ const CORE = [
   './play/manifest.webmanifest',
   './assets/icon.svg',
   './assets/icon-192.png',
-  './assets/icon-512.png'
+  './assets/icon-512.png',
+  // the landing page shows these; the badges and the support block were added after this list
+  './assets/app-desktop.png', './assets/support-portrait.jpg', './assets/upi-qr.svg',
+  './assets/badge-licence.svg', './assets/badge-tests.svg', './assets/badge-size.svg',
+  './assets/badge-deps.svg', './assets/badge-offline.svg', './assets/badge-rubrics.svg'
 ];
 
 self.addEventListener('install', e => {
