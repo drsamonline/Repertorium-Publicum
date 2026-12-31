@@ -65,6 +65,8 @@ jobs:
         id: chrome
       - name: Install puppeteer-core, which the page suite drives
         run: npm install --no-save puppeteer-core
+      - name: Every file the page loads is in the worker's cache list
+        run: node tools/check-sw.mjs
       - name: The five checks, pinned to gate-kit's canonical commit
         env:
           CHROME: ${{ steps.chrome.outputs.chrome-path }}
